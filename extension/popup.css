@@ -1,0 +1,181 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 320px;
+  padding: 20px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: #0a0a0a;
+  color: #e0e0e0;
+}
+
+/* ── Header ── */
+.header {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.header h1 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #10d1fe;
+  letter-spacing: 0.02em;
+}
+
+.header .subtitle {
+  font-size: 0.72rem;
+  color: #777;
+  margin-top: 4px;
+}
+
+/* ── Steps ── */
+.step {
+  margin-bottom: 14px;
+}
+
+.step-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.step-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #10d1fe;
+  color: #000;
+  font-size: 0.75rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.step-text {
+  font-size: 0.82rem;
+  color: #ccc;
+}
+
+/* ── Server selector ── */
+.server-select {
+  width: 100%;
+  padding: 9px 10px;
+  border: 1px solid #333;
+  border-radius: 6px;
+  background: #151515;
+  color: #e0e0e0;
+  font-size: 0.85rem;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%23888' viewBox='0 0 16 16'%3E%3Cpath d='M8 11L3 6h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  transition: border-color 0.2s;
+}
+
+.server-select:hover,
+.server-select:focus {
+  border-color: #10d1fe;
+  outline: none;
+}
+
+/* ── Buttons ── */
+.btn {
+  display: block;
+  width: 100%;
+  padding: 11px 14px;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s, box-shadow 0.2s;
+  text-align: center;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.btn-secondary {
+  background: #1e1e1e;
+  color: #10d1fe;
+  border: 1px solid #2a2a2a;
+}
+
+.btn-secondary:hover {
+  background: #252525;
+  border-color: #10d1fe;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #10d1fe 0%, #0ea5d3 100%);
+  color: #000;
+  box-shadow: 0 2px 8px rgba(16, 209, 254, 0.25);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #33daff 0%, #10bfe8 100%);
+  box-shadow: 0 4px 14px rgba(16, 209, 254, 0.35);
+}
+
+.btn-primary:disabled {
+  background: #333;
+  color: #666;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* ── Divider ── */
+.divider {
+  height: 1px;
+  background: #222;
+  margin: 16px 0;
+}
+
+/* ── Status ── */
+#status {
+  margin-top: 12px;
+  font-size: 0.78rem;
+  text-align: center;
+  min-height: 1.2em;
+  word-break: break-word;
+  line-height: 1.4;
+  transition: color 0.2s;
+}
+
+.status-error {
+  color: #ff5555 !important;
+}
+
+.status-success {
+  color: #50fa7b !important;
+}
+
+.status-info {
+  color: #10d1fe !important;
+}
+
+/* ── Footer ── */
+.footer {
+  margin-top: 14px;
+  text-align: center;
+  font-size: 0.68rem;
+  color: #555;
+}
+
+.footer a {
+  color: #10d1fe;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
